@@ -19,6 +19,7 @@ The development flow of the project was fine as I focused on the base level firs
 
 ### What could have been better?
 * The feature prioritization was a bit messy
+* I only did user flow and wireframe in pen and paper, not sure if it's better if I create a proper diagram first
 
 ### What would you do differently next time?
 * Get more feedback throughout the project
