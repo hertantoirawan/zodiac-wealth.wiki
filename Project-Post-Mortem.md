@@ -11,6 +11,8 @@
 
 ### What would you do differently next time?
 * Find npm packages for the stocks info instead of directly calling the APIs
+* Commit more and commit frequently, especially for core features.
+* Organizing your views folder to include a partials folder to know what can be reused
 
 # Process Review
 "Process" refers to app development steps and strategy.
