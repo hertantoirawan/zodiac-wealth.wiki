@@ -18,5 +18,5 @@ This app is created for [Rocket Academy Coding Bootcamp Project 2](https://bootc
 - [ ] Add more design to the header, maybe different color background
 - [ ] Make the UI design not so bland
 - [ ] Salt hash function to add another layer of security
-
+- [ ] Use custom middleware to help remove repetitive code (e.g authentication)
 
