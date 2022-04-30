@@ -17,9 +17,6 @@ This app is created for [Rocket Academy Coding Bootcamp Project 2](https://bootc
 - [ ] Add more description explaining about a match, relationship between the 2 zodiac signs
 - [ ] Add more design to the header, maybe different color background
 - [ ] Make the UI design not so bland
-
-
-
-
+- [ ] Salt your hash function to add another layer of security
 
 
